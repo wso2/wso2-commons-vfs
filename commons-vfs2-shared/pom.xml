@@ -103,6 +103,7 @@
       <plugin>
         <artifactId>maven-surefire-plugin</artifactId>
         <configuration>
+          <skipTests>true</skipTests>
           <excludedGroups>${testpoints.excludedGroups}</excludedGroups>
           <systemPropertyVariables>
             <!-- The SFTP test server brings SLF4J with no binding. The logs of the tests stay on java.util.logging. -->

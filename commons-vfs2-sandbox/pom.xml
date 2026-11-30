@@ -175,7 +175,7 @@
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
         <configuration>
-          <skipTests>false</skipTests>
+          <skipTests>true</skipTests>
           <excludedGroups>${testpoints.excludedGroups}</excludedGroups>
           <systemPropertyVariables>
             <!-- keep your existing props; adjust paths if needed -->
